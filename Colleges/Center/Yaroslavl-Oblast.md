@@ -33,6 +33,7 @@
 | -------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
 | Мышкин               | Мышкинский центр профессионального образования Угличского профессионально-педагогического колледжа | [ДСП][mcppo_dsp]<br/>[сайт][mcppo_site1]<br/>[вк][mcppo_vk1]                                                                                                                    | [ДСП][mcppo_dsp_arch]<br/>[сайт][mcppo_site1_arch]<br/>[вк][mcppo_vk1_arch]                                                                                                                              | 1. Кошелева Татьяна Алексеевна<br/>2. Сорокоумова Елена ([vk][mcppo_sorokoumova_vk])<br/>2. Клевцов Андрей ([vk][mcppo_klevtsov_vk], [@][mcppo_klevtsov_email]) |                           |
 | Переславль-Залесский | Переславский колледж им. А. Невского                                                               | [сайт 1][college_nevskogo_1195]<br/>[сайт 2][college_nevskogo_1196]<br/>[сайт 3][college_nevskogo_1197]<br/>[сайт 4][college_nevskogo_1200]<br/>[сайт 5][college_nevskogo_1204] | [сайт 1][college_nevskogo_1195_arch]<br/>[сайт 2][college_nevskogo_1196_arch]<br/>[сайт 3][college_nevskogo_1197_arch]<br/>[сайт 4][college_nevskogo_1200_arch]<br/>[сайт 5][college_nevskogo_1204_arch] | 1. Белова Елена Викторовна<br/>3. Соков Евгений Вячеславович<br/>3. Акуленко Олег Андреевич<br/>3. Рождественский Евгений Всеволодович                          |                           |
+| Ярославль            | Региональный многопрофильный колледж                                                               | [вк 1][rmk_vk1]<br/>[вк 2][rmk_vk2]<br/>[вк 3][rmk_vk3]<br/>[вк 4][rmk_vk4]                                                                                                     | [вк 1][rmk_vk1_arch]<br/>[вк 2][rmk_vk2_arch]<br/>[вк 3][rmk_vk3_arch]<br/>[вк 4][rmk_vk4_arch]                                                                                                          | 1. Пугачев Вячеслав Васильевич                                                                                                                                  |                           |
 
 [mcppo_dsp]: https://pu34-msh.edu.yar.ru/dsp__rekomendatsii_minoboroni_compressed.pdf
 
@@ -71,3 +72,19 @@
 [college_nevskogo_1204]: https://college-nevskogo.edu.yar.ru//newsitem.html?id=1204
 
 [college_nevskogo_1204_arch]: https://web.archive.org/web/20260426224411/https://college-nevskogo.edu.yar.ru//newsitem.html?id=1204
+
+[rmk_vk1]: https://vk.ru/wall-118323462_4342
+
+[rmk_vk2]: https://vk.ru/wall-118323462_3949
+
+[rmk_vk3]: https://vk.ru/wall-118323462_4835
+
+[rmk_vk4]: https://vk.ru/wall-118323462_4489
+
+[rmk_vk1_arch]: https://archive.li/vW01p
+
+[rmk_vk2_arch]: https://archive.li/sl3Ef
+
+[rmk_vk3_arch]: https://archive.li/GY5g3
+
+[rmk_vk4_arch]: https://archive.li/CvH9V
