@@ -31,22 +31,29 @@
 
 ## Институты
 
-| Город           | Институт                                | Ссылки                                              | Копии                                                               | Ответственные лица                                                                           | Структурные подразделения |
-| --------------- | --------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------- |
-| Петергоф        | Институт химии СПбГУ                    | [сайт][chem_site]                                   | [сайт][chem_site_archive]                                           | 1. Балова Ирина Анатольевна ([@][balova_mail])                                               |                           |
-| Санкт-Петербург | Институт истории СПбГУ                  | [сайт 1][history_site1]<br/>[сайт 2][history_site2] | [сайт 1][history_site1_archive]<br/>[сайт 2][history_site2_archive] | 1. Даудов Абдулла Хамидович ([@][daudov_mail])                                               |                           |
-| Санкт-Петербург | Институт когнитивных исследований СПбГУ | [сайт][ics_site]                                    | [сайт][ics_site_archive]                                            | 1. Черниговская Татьяна Владимировна ([@][chernigovskaya_mail], [wiki][chernigovskaya_wiki]) |                           |
+| Город           | Институт                                                           | Ссылки                                                                        | Копии                                                                                   | Ответственные лица                                                                                                                                                                   | Структурные подразделения |
+| --------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------- |
+| Петергоф        | Институт химии СПбГУ                                               | [сайт][chem_site]                                                             | [сайт][chem_site_archive]                                                               | 1. Балова Ирина Анатольевна ([@][balova_mail], [@][balova_email2])                                                                                                                   |                           |
+| Санкт-Петербург | Институт истории СПбГУ                                             | [сайт 1][history_site1]<br/>[сайт 2][history_site2]                           | [сайт 1][history_site1_archive]<br/>[сайт 2][history_site2_archive]                     | 1. Даудов Абдулла Хамидович ([@][daudov_mail])                                                                                                                                       |                           |
+| Санкт-Петербург | Институт когнитивных исследований СПбГУ                            | [сайт][ics_site]                                                              | [сайт][ics_site_archive]                                                                | 1. Черниговская Татьяна Владимировна ([@][chernigovskaya_mail], [@][tvchern_email2], [wiki][chernigovskaya_wiki])                                                                    |                           |
+| Санкт-Петербург | Институт наук о Земле СПбГУ                                        | [сайт][spbu_earth_bpla_site1]                                                 | [сайт][spbu_earth_bpla_site1_arch]                                                      | 1. Чистяков Кирилл Валентинович ([@][spbu_earth_chistyakov_email1], [@][spbu_earth_chistyakov_email2], [профиль][spbu_earth_chistyakov_profile], [wiki][spbu_earth_chistyakov_wiki]) |                           |
+| Санкт-Петербург | Институт философии СПбГУ                                           | [сайт 1][spbu_philosophy_bpla_site1]<br/>[сайт 2][spbu_philosophy_bpla_site2] | [сайт 1][spbu_philosophy_bpla_site1_arch]<br/>[сайт 2][spbu_philosophy_bpla_site2_arch] | 1. Кузнецов Никита Всеволодович ([@][spbu_philosophy_kuznetsov_email])                                                                                                               |                           |
+| Санкт-Петербург | Институт «Высшая школа журналистики и массовых коммуникаций» СПбГУ | [сайт 1][spbu_journ_bpla_site1]<br/>[сайт 2][spbu_journ_bpla_site2]           | [сайт 1][spbu_journ_bpla_site1_arch]<br/>[сайт 2][spbu_journ_bpla_site2_arch]           | 1. Пую Анатолий Степанович ([@][spbu_journ_puju_email], [wiki][spbu_journ_puju_wiki], [профиль][spbu_journ_puju_profile])                                                            |                           |
 
 ## Факультеты
 
-| Город           | Факультет                                                    | Ссылки                                            | Копии                                                             | Ответственные лица                                                                                                      | Структурные подразделения |
-| --------------- | ------------------------------------------------------------ | ------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------- |
-| Петергоф        | Математико-механический факультет СПбГУ                      | [сайт][math_site]                                 | [сайт][math_site_archive]                                         | 1. Кустова Елена Владимировна                                                                                           |                           |
-| Петергоф        | Факультет прикладной математики – процессов управления СПбГУ | [сайт 1][apmath_site1]<br/>[сайт 2][apmath_site2] | [сайт 1][apmath_site1_archive]<br/>[сайт 2][apmath_site2_archive] | 1. Крылатов Александр Юрьевич ([@][krylatov_mail])                                                                      |                           |
-| Петергоф        | Физический факультет СПбГУ                                   | [сайт][phys_site]                                 | [сайт][phys_site_archive]                                         | 1. Ковальчук Михаил Валентинович ([профиль][kovalchuk_profile], [wiki][kovalchuk_wiki], [профиль РАН][kovalchuk_ras])   |                           |
-| Санкт-Петербург | Биологический факультет СПбГУ                                | [сайт][bio_site]                                  | [сайт][bio_site_archive]                                          | 1. Тихонович Игорь Анатольевич ([@][tikhonovich_mail], [wiki][tikhonovich_wiki], [профиль РАН][tikhonovich_ras])        |                           |
-| Санкт-Петербург | Восточный факультет СПбГУ                                    | [сайт][orient_site]                               | [сайт][orient_site_archive]                                       | 1. Пиотровский Михаил Борисович ([профиль][piotrovsky_profile], [wiki][piotrovsky_wiki], [профиль РАН][piotrovsky_ras]) |                           |
-| Санкт-Петербург | Факультет математики и компьютерных наук СПбГУ               | [сайт][math_cs_site]                              | [сайт][math_cs_site_archive]                                      | 1. Петров Виктор Александрович ([@][petrov_mail], [профиль][petrov_profile])                                            |                           |
+| Город           | Факультет                                                    | Ссылки                                                                                            | Копии                                                                                                            | Ответственные лица                                                                                                                                                                                  | Структурные подразделения |
+| --------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
+| Петергоф        | Математико-механический факультет СПбГУ                      | [сайт][math_site]                                                                                 | [сайт][math_site_archive]                                                                                        | 1. Кустова Елена Владимировна ([@][kustova_email1])                                                                                                                                                 |                           |
+| Петергоф        | Факультет прикладной математики – процессов управления СПбГУ | [сайт 1][apmath_site1]<br/>[сайт 2][apmath_site2]                                                 | [сайт 1][apmath_site1_archive]<br/>[сайт 2][apmath_site2_archive]                                                | 1. Крылатов Александр Юрьевич ([@][krylatov_mail], [@][krylatov_email2], [профиль][krylatov_profile])                                                                                               |                           |
+| Петергоф        | Физический факультет СПбГУ                                   | [сайт][phys_site]                                                                                 | [сайт][phys_site_archive]                                                                                        | 1. Ковальчук Михаил Валентинович ([профиль][kovalchuk_profile], [wiki][kovalchuk_wiki], [профиль РАН][kovalchuk_ras])                                                                               |                           |
+| Санкт-Петербург | Биологический факультет СПбГУ                                | [сайт][bio_site]                                                                                  | [сайт][bio_site_archive]                                                                                         | 1. Тихонович Игорь Анатольевич ([@][tikhonovich_mail], [wiki][tikhonovich_wiki], [профиль РАН][tikhonovich_ras])                                                                                    |                           |
+| Санкт-Петербург | Восточный факультет СПбГУ                                    | [сайт][orient_site]                                                                               | [сайт][orient_site_archive]                                                                                      | 1. Пиотровский Михаил Борисович ([профиль][piotrovsky_profile], [wiki][piotrovsky_wiki], [профиль РАН][piotrovsky_ras])                                                                             |                           |
+| Санкт-Петербург | Факультет искусств СПбГУ                                     | [сайт 1][spbu_arts_bpla_site1]<br/>[сайт 2][spbu_arts_bpla_site2]                                 | [сайт 1][spbu_arts_bpla_site1_arch]<br/>[сайт 2][spbu_arts_bpla_site2_arch]                                      | 1. Гергиев Валерий Абисалович ([@][spbu_arts_gergiev_email], [wiki][spbu_arts_gergiev_wiki])                                                                                                        |                           |
+| Санкт-Петербург | Факультет математики и компьютерных наук СПбГУ               | [сайт][math_cs_site]                                                                              | [сайт][math_cs_site_archive]                                                                                     | 1. Петров Виктор Александрович ([@][petrov_mail], [@][vapetrov_email2], [@][vapetrov_email3], [профиль][petrov_profile])                                                                            |                           |
+| Санкт-Петербург | Филологический факультет СПбГУ                               | [сайт][spbu_phil_bpla_site1]                                                                      | [сайт][spbu_phil_bpla_site1_arch]                                                                                | 1. Корышев Михаил Витальевич ([@][spbu_phil_koryshev_email])                                                                                                                                        |                           |
+| Санкт-Петербург | Экономический факультет СПбГУ                                | [сайт][spbu_econ_bpla_site1]                                                                      | [сайт][spbu_econ_bpla_site1_arch]                                                                                | 1. Маргания Отар Леонтьевич ([@][spbu_econ_marganiya_email], [профиль][spbu_econ_marganiya_profile], [wiki][spbu_econ_marganiya_wiki])                                                              |                           |
+| Санкт-Петербург | Юридический факультет СПбГУ                                  | [сайт 1][spbu_law_bpla_site1]<br/>[сайт 2][spbu_law_bpla_site2]<br/>[сайт 3][spbu_law_bpla_site3] | [сайт 1][spbu_law_bpla_site1_arch]<br/>[сайт 2][spbu_law_bpla_site2_arch]<br/>[сайт 3][spbu_law_bpla_site3_arch] | 1. Белов Сергей Александрович ([@][spbu_law_belov_email], [профиль][spbu_law_belov_profile])<br/>2. Савинов Владимир Александрович ([@][spbu_law_savinov_email])<br/>3. Шудрик Владимир Григорьевич |                           |
 
 [phys_site]: https://phys.spbu.ru/2-uncategorised/3914-v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnykh-vozdushnykh-sudov.html
 
@@ -68,15 +75,23 @@
 
 [krylatov_mail]: mailto:a.krylatov@spbu.ru
 
+[krylatov_email2]: mailto:partizan-sasha@yandex.ru
+
+[krylatov_profile]: https://apmath.spbu.ru/fakulet/prepodavateli/285-krylatov-aleksandr-yurevich.html
+
 [math_site]: https://math.spbu.ru/rus/2619-v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnykh-vozdushnykh-sudov.html
 
 [math_site_archive]: https://archive.ph/cGNFm
+
+[kustova_email1]: mailto:e.kustova@spbu.ru
 
 [chem_site]: https://chem.spbu.ru/novosti/x1lixx1rd1-v-spbgu-rasskazhut-kak-stat-operatorom-b
 
 [chem_site_archive]: https://web.archive.org/web/20260520164317/https://chem.spbu.ru/novosti/x1lixx1rd1-v-spbgu-rasskazhut-kak-stat-operatorom-b
 
 [balova_mail]: mailto:i.balova@spbu.ru
+
+[balova_email2]: mailto:IrinaBalova@yandex.ru
 
 [history_site1]: https://history.spbu.ru/
 
@@ -94,6 +109,8 @@
 
 [chernigovskaya_mail]: mailto:t.chernigovskaya@spbu.ru
 
+[tvchern_email2]: mailto:tatiana@TC3839.spb.edu
+
 [chernigovskaya_wiki]: https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F,_%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%BD%D0%B0
 
 [math_cs_site]: https://math-cs.spbu.ru/sluzhba-v-vojskah-bespilotnyh-sistem/
@@ -101,6 +118,10 @@
 [math_cs_site_archive]: https://archive.ph/sDrT7
 
 [petrov_mail]: mailto:victorapetrov@gmail.com
+
+[vapetrov_email2]: mailto:victorapetrov@googlemail.com
+
+[vapetrov_email3]: mailto:victor@vp11701.spb.edu
 
 [petrov_profile]: https://math-cs.spbu.ru/people/petrov-v-a/
 
@@ -123,3 +144,85 @@
 [tikhonovich_wiki]: https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87,_%D0%98%D0%B3%D0%BE%D1%80%D1%8C_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87
 
 [tikhonovich_ras]: https://new.ras.ru/academy-new/staff/akademiki/tikhonovich-igor-anatolevich/
+
+[spbu_earth_bpla_site1]: https://earth.spbu.ru/tpost/he6txkuot1-v-spbgu-rasskazhut-kak-stat-operatorom-b
+
+[spbu_earth_bpla_site1_arch]: https://archive.li/8mLZd
+
+[spbu_earth_chistyakov_email1]: mailto:kirill.chistyakov@gmail.com
+
+[spbu_earth_chistyakov_email2]: mailto:k.chistyakov@spbu.ru
+
+[spbu_earth_chistyakov_profile]: https://earth.spbu.ru/director
+
+[spbu_earth_chistyakov_wiki]: https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%81%D1%82%D1%8F%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87
+
+[spbu_journ_bpla_site1]: https://jf.spbu.ru/
+
+[spbu_journ_bpla_site1_arch]: https://archive.li/9wuSi
+
+[spbu_journ_bpla_site2]: https://jf.spbu.ru/news/144-17505.html
+
+[spbu_journ_bpla_site2_arch]: https://archive.li/QS4tr
+
+[spbu_journ_puju_email]: mailto:a.puju@spbu.ru
+
+[spbu_journ_puju_wiki]: https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%8E,_%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D0%B9_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87
+
+[spbu_journ_puju_profile]: https://jf.spbu.ru/about/6973.html
+
+[spbu_phil_bpla_site1]: https://phil.spbu.ru/tpost/ky01ylr071-v-spbgu-rasskazhut-kak-stat-operatorom-b
+
+[spbu_phil_bpla_site1_arch]: https://archive.li/JaZZH
+
+[spbu_phil_koryshev_email]: mailto:m.koryshev@spbu.ru
+
+[spbu_arts_bpla_site1]: https://arts.spbu.ru/
+
+[spbu_arts_bpla_site1_arch]: https://archive.li/ewIOy
+
+[spbu_arts_bpla_site2]: https://arts.spbu.ru/v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnykh-vozdushnykh-sudov
+
+[spbu_arts_bpla_site2_arch]: https://megalodon.jp/2026-1222-1633-52/https://arts.spbu.ru:443/v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnykh-vozdushnykh-sudov
+
+[spbu_arts_gergiev_email]: mailto:v.gergiev@spbu.ru
+
+[spbu_arts_gergiev_wiki]: https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2,_%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%90%D0%B1%D0%B8%D1%81%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%87
+
+[spbu_law_bpla_site1]: https://students.spbu.ru/mmen-meroprijatija/otchety-o-meropriyatiyakh/9189-studentam-rasskazali-o-vojskakh-bespilotnykh-sistem.html
+
+[spbu_law_bpla_site1_arch]: https://archive.li/HQi0m
+
+[spbu_law_bpla_site2]: https://law.spbu.ru/slajder-na-glavnoj-stranice/sluzhba-v-vojskah-bespilotnyh-sistem/
+
+[spbu_law_bpla_site2_arch]: https://archive.li/R6kiI
+
+[spbu_law_bpla_site3]: https://law.spbu.ru/all_news/2026-02-17-1/
+
+[spbu_law_bpla_site3_arch]: https://megalodon.jp/2026-1222-1647-59/https://law.spbu.ru:443/all_news/2026-02-17-1/
+
+[spbu_law_belov_email]: mailto:s.a.belov@spbu.ru
+
+[spbu_law_belov_profile]: https://law.spbu.ru/aboutfaculty/teachers/belov/
+
+[spbu_law_savinov_email]: mailto:v.savinov@spbu.ru
+
+[spbu_econ_bpla_site1]: https://econ.spbu.ru/ru/news-events/news/v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnyh-vozdushnyh-sudov
+
+[spbu_econ_bpla_site1_arch]: https://archive.li/4Vk3f
+
+[spbu_econ_marganiya_email]: mailto:o.marganiya@spbu.ru
+
+[spbu_econ_marganiya_profile]: https://econ.spbu.ru/ru/people/marganiya-otar-leontevich
+
+[spbu_econ_marganiya_wiki]: https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D1%8F,_%D0%9E%D1%82%D0%B0%D1%80_%D0%9B%D0%B5%D0%BE%D0%BD%D1%82%D1%8C%D0%B5%D0%B2%D0%B8%D1%87
+
+[spbu_philosophy_bpla_site1]: https://philosophy.spbu.ru/ru/
+
+[spbu_philosophy_bpla_site1_arch]: https://archive.li/aOl09
+
+[spbu_philosophy_bpla_site2]: https://philosophy.spbu.ru/ru/983-v-spbgu-rasskazhut-kak-stat-operatorom-bespilotnykh-vozdushnykh-sudov.html
+
+[spbu_philosophy_bpla_site2_arch]: https://archive.li/fIV0g
+
+[spbu_philosophy_kuznetsov_email]: mailto:nikita2554@mail.ru
