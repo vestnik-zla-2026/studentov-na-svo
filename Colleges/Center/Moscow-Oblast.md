@@ -34,6 +34,7 @@
 | Королёв                      | Колледж космического машиностроения и технологий Технологического университета им. дважды Героя Советского Союза, летчика-космонавта А. А. Леонова — филиала Московского государственного университета геодезии и картографии | [сайт][kkmt_site1]                                              | [сайт][kkmt_site1_arch]                                                   | 1. Антропова Елена Викторовна<br/>3. Ковтуненко Владимир Сергеевич<br/>3. Орлов Денис Евгеньевич<br/>3. Яковлева Инна Алмазовна |                           |
 | Одинцово                     | Отделение среднего профессионального образования (колледж) Одинцовского филиала Международного юридического института                                                                                                         | [сайт][mju_odintsovo_spo_site1]<br/>[вк][mju_odintsovo_spo_vk1] | [сайт][mju_odintsovo_spo_site1_arch]<br/>[вк][mju_odintsovo_spo_vk1_arch] | 1. Еремеева Татьяна Юрьевна<br/>3. Иванова Наталья Владимировна                                                                 |                           |
 | Подольск                     | Московский областной современный колледж                                                                                                                                                                                      | [сайт][mosk_site1]                                              | [сайт][mosk_site1_archive]                                                | 1. Панарин Андрей Александрович<br/>1. Рау Тамара Владимировна                                                                  |                           |
+| Реутов                       | Подмосковный колледж «Энергия»                                                                                                                                                                                                | [сайт][pkenergia_site1]                                         | [сайт][pkenergia_site1_arch]                                              | 1. Подоляк Константин Сергеевич ([профиль][pkenergia_podolyak_profile])                                                         |                           |
 | Черкизово (г. о. Пушкинский) | Колледж Российского государственного университета туризма и сервиса                                                                                                                                                           | [вк][rgu_turserv_college_vk1]                                   | [вк][rgu_turserv_college_vk1_arch]                                        | 1. Музурова Надежда Николаевна                                                                                                  |                           |
 
 [kkmt_site1]: https://unitech-mo.ru/news/34395/
@@ -51,6 +52,12 @@
 [mosk_site1]: https://mymosk.ru/news/vstrecha-s-predstavitelyami-sluzhby-obespecheniya-pogranichnoj-sluzhby-n790.html
 
 [mosk_site1_archive]: https://web.archive.org/web/20260816084718/https://mymosk.ru/news/vstrecha-s-predstavitelyami-sluzhby-obespecheniya-pogranichnoj-sluzhby-n790.html
+
+[pkenergia_site1]: https://energypk.ru/it-v-pikseljah-i-metalle-kak-vypuskniki-pk-jenergija-vybirajut-vojska-bespilotnyh-sistem/
+
+[pkenergia_site1_arch]: https://web.archive.org/web/20261123124822/https://energypk.ru/it-v-pikseljah-i-metalle-kak-vypuskniki-pk-jenergija-vybirajut-vojska-bespilotnyh-sistem/
+
+[pkenergia_podolyak_profile]: https://energypk.ru/glavnaja/o-direktore/
 
 [rgu_turserv_college_vk1]: https://vk.ru/wall-77834256_3098
 
